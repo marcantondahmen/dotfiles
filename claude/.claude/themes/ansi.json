@@ -61,6 +61,12 @@
 		"rainbow_green_shimmer": "ansi:greenBright",
 		"rainbow_blue_shimmer": "ansi:cyanBright",
 		"rainbow_indigo_shimmer": "ansi:blueBright",
-		"rainbow_violet_shimmer": "ansi:magentaBright"
+		"rainbow_violet_shimmer": "ansi:magentaBright",
+		"diffAdded": "#2a5159",
+		"diffRemoved": "#7d434a",
+		"diffAddedDimmed": "#2a5159",
+		"diffRemovedDimmed": "#7d434a",
+		"diffAddedWord": "#449dab",
+		"diffRemovedWord": "#80363e"
 	}
 }
