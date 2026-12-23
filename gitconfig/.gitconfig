@@ -1,0 +1,11 @@
+[user]
+	useConfigOnly = true
+	signingkey = ~/.ssh/id_ed25519_commit_signing_only.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[include]
+	path = ~/.gitconfig.local
