@@ -20,14 +20,20 @@ On Arch:
 sudo pacman -S stow
 ```
 
-Then simply clone the repository to your home directory and run `stow`:
+> [!IMPORTANT]
+> This config ships a `.gitconfig` that automatically signs commits. Rename the existing file to `.gitconfig.local` before continuing.
+
+Then simply clone the repository to your home directory, rename your current `.gitconfig` and then run `stow`:
 
 ```bash
 cd ~
 git clone git@github.com:marcantondahmen/dotfiles.git
+mv .gitconfig .gitconfig.local
 cd ~/dotfiles
 stow */
 ```
+
+The `.gitconfig.local` is included automatically and should contain your user details. Automatic commit signing can be disabled by removing the symlink to the `.gitconfig` in this repository and restore the original file.
 
 ## macOS
 
