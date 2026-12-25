@@ -8,6 +8,8 @@ set main-view-date-format = "%a %F %H:%M"
 set commit-order = date
 set tab-size = 4
 
+bind generic P !git push
+
 color "---"                         blue    default
 color "diff --"                     yellow  default
 color "--- "                        yellow  default
