@@ -10,6 +10,9 @@ set tab-size = 4
 
 bind generic P !git push
 
+# Discard tracked and untracked changes
+bind status D ?sh -c 'if git ls-files --error-unmatch -- "$1" >/dev/null 2>&1; then git restore -- "$1"; else git clean -f -- "$1"; fi' -- %(file)
+
 color "---"                         blue    default
 color "diff --"                     yellow  default
 color "--- "                        yellow  default
