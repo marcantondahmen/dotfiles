@@ -8,10 +8,17 @@ set main-view-date-format = "%a %F %H:%M"
 set commit-order = date
 set tab-size = 4
 
+# Push
 bind generic P !git push
 
 # Discard tracked and untracked changes
 bind status D ?sh -c 'if git ls-files --error-unmatch -- "$1" >/dev/null 2>&1; then git restore -- "$1"; else git clean -f -- "$1"; fi' -- %(file)
+
+# Stash changes
+bind status Z !git stash push --include-untracked -m "%(prompt Stash message: )"
+
+# File history
+bind generic H !tig --follow -- %(file)
 
 color "---"                         blue    default
 color "diff --"                     yellow  default
