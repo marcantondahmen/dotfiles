@@ -9,7 +9,7 @@
 			"Read(config/*.php)"
 		],
 		"defaultMode": "plan",
-		"blockWritesOutsideWorkingDirectories": true
+		"blockWritesOutsideWorkingDirectories": true,
 		"blockReadsOutsideWorkingDirectories": true
 	},
 	"model": "opus",
