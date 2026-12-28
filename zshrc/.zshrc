@@ -50,7 +50,6 @@ alias xx='exit'
 alias gc='git checkout'
 alias gp='git pull'
 alias gs='git status'
-alias gu='gitui'
 alias gl="git log \
 	--graph --decorate --branches --color \
 	--pretty=format:'%C(blue) %h%C(auto)%d %Creset%s %C(#1abc9c)%cr %C(#545c7e)%ce%Creset' | \
