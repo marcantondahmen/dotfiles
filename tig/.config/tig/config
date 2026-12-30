@@ -8,6 +8,10 @@ set main-view-date-format = "%a %F %H:%M"
 set commit-order = date
 set tab-size = 4
 
+# Required when opening main and status side by side in tmux
+set refresh-mode = periodic
+set refresh-interval = 5
+
 # Push
 bind generic P !git push
 
